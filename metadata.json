@@ -1,0 +1,6 @@
+{
+  "name": "Levora",
+  "description": "A luxury fashion clothing brand storefront featuring editorial lookbooks, curated seasonal collections, smooth transitions, and an elegant shopping experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
